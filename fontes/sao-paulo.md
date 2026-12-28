@@ -1,6 +1,6 @@
 # São Paulo
 
-Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Os endereços abertos foram testados via HTTP em 27/12/2026; fontes que pedem login, CAPTCHA ou busca interativa no navegador estão marcadas como não testadas na coluna Controle.
+Quem conferiu e quando: brunomartinsmv, dezembro de 2026. O aviso sobre nomes de sítio no ABC é de [araujogbs](https://github.com/araujogbs), em 28/12/2026. Os endereços abertos foram testados via HTTP em 27/12/2026; fontes que pedem login, CAPTCHA ou busca interativa no navegador estão marcadas como não testadas na coluna Controle.
 
 ## Pela internet
 
