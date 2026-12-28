@@ -35,6 +35,20 @@ Conserte primeiro o que está perto: avós e bisavós. Um erro ali derruba tudo 
 13. **Resumo de buscador não é fonte.** Abra a página.
 14. **Resultado igual por cópia.** Duas árvores que beberam da mesma fonte são uma prova só.
 
+## A ficha já estava pronta: como medir o que ela vale
+
+Você procura um antepassado e ele aparece inteiro na árvore coletiva, com pais, avós e cidade na Europa. A armadilha 14 acima diz o problema em uma linha; esta seção diz como conferir, em cinco minutos, antes de copiar qualquer coisa.
+
+1. **Leia o número ao lado de cada dado.** Na ficha, cada fato traz a sua contagem: "Nascimento • 2 fontes", "Morte • 0 fontes". Dado com zero não veio de papel nenhum. É comum a data de nascimento completa, com dia e mês, estar zerada enquanto o nome tem três fontes.
+2. **Abra a aba Fontes.** Ela lista cada documento, quem anexou e quando. É a única forma de saber **quais** são.
+3. **Compare com o que você já tem.** Documento que você já leu não é confirmação: é a mesma dedução, feita por outra pessoa. Documento diferente do seu, aí sim, vale abrir.
+4. **Veja o rodapé, "Últimas alterações".** Ramo inteiro mexido no mesmo dia, pela mesma conta, costuma ser montado de uma vez, por dedução, e não achado registro por registro.
+5. **Leia o aviso de ajuda à pesquisa.** O próprio FamilySearch aponta "nascimento depois da morte do pai", "buraco de três anos ou mais entre irmãos" e coisas assim. Aviso desses é sinal de que alguma data da ficha está errada, e você não sabe qual.
+
+**Exemplo.** A certidão de casamento prova que Bento Jatobá é filho de Rita Curió. Procurando a Rita, você acha uma ficha pronta: pais, avós e a cidade na Itália. Antes de copiar, abre a aba Fontes: há uma só, o mesmo casamento do Bento que você leu ontem. Tudo acima da Rita naquela ficha é dedução de outra pessoa. O passo continua **provável**.
+
+**Quando engana.** Fonte anexada não quer dizer fonte lida: muita gente anexa pelo índice, sem abrir a imagem. Fonte diferente da sua pode ser outro índice do mesmo documento — confira o número do filme antes de contar como segunda prova. E o contrário também vale: ficha sem fonte nenhuma pode estar certa, vinda da memória de um parente. Só não serve para subir a nota do seu passo.
+
 ## Homônimos: a linha do tempo
 Dois homens com o mesmo nome no mesmo lugar? Faça uma linha para cada registro com data, estado civil, profissão, cônjuge e moradia. Se um é "solteiro" num ano em que o outro já é "viúvo", são dois. Isso já derrubou um ramo inteiro que parecia pronto.
 
