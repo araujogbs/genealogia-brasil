@@ -68,6 +68,9 @@ Número baixo não quer dizer que não há livro: ele pode estar indexado só co
 - **Curinga com "exato" no campo vizinho pode dar zero.** Num teste, `Bent*` com `Jatobá` exato deu zero, e `Bento` com `Jatobá`, os dois exatos, trouxe dezesseis. Em outro teste, curinga e "exato" juntos funcionaram. O zero vem sem aviso: antes de acreditar, tire o "exato" ou o curinga e refaça.
 - **A busca exige sobrenome.** Só com primeiro nome, mesmo com lugar exato e janela de dez anos, ela responde "Inclua o sobrenome para evitar esta mensagem" e não devolve nada. O mesmo no texto completo. Quando você tem o primeiro nome e a cidade, mas o sobrenome pode sair de dez jeitos no índice, faça uma busca para cada grafia, ou filtre lugar e ano com um sobrenome comum e leia a lista inteira procurando o primeiro nome.
 
+- **No texto completo, nome de cidade solto não filtra cidade: filtra rua.** Somar `+Cidade` ao sobrenome parece restringir, mas o texto completo procura a palavra em qualquer lugar da folha, e muita cidade brasileira tem o nome repetido em avenida, praça, bairro e fazenda de outros municípios. Num teste de 28/12/2026, um sobrenome somado a um município do ABC devolveu 1.270 resultados, e a primeira página inteira era cartório de outra comarca, a 400 km dali, cujo endereço é uma avenida com o nome daquele município. Para filtrar lugar de verdade, use o painel **Local** à esquerda dos resultados, e não a palavra na busca.
+- **Frase de duas palavras entre aspas pode ser recusada.** `+"Bento Jatobá"` às vezes volta com "Inclua o sobrenome para evitar esta mensagem", enquanto `+"Bento" +"Jatobá"` e `+"Bento Jatobá Curió"`, de três palavras, passam. Se for recusada, separe em duas palavras com aspas cada uma — mas lembre que aí elas podem ser de pessoas diferentes da mesma folha.
+
 ## A busca não acha: folheie pela transcrição
 
 Livro com texto completo mostra a transcrição ao lado da imagem, e ela muda junto quando você troca o número da imagem.
