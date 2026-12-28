@@ -37,17 +37,19 @@ Conserte primeiro o que está perto: avós e bisavós. Um erro ali derruba tudo 
 
 ## A ficha já estava pronta: como medir o que ela vale
 
-Você procura um antepassado e ele aparece inteiro na árvore coletiva, com pais, avós e cidade na Europa. A armadilha 14 acima diz o problema em uma linha; esta seção diz como conferir, em cinco minutos, antes de copiar qualquer coisa.
+Você procura um antepassado e ele aparece inteiro na árvore coletiva, com pais, avós e cidade na Europa. Pode ser cópia do mesmo papel que você já tem (armadilha 14). Confira antes de copiar qualquer coisa. Leva uns cinco minutos.
 
-1. **Leia o número ao lado de cada dado.** Na ficha, cada fato traz a sua contagem: "Nascimento • 2 fontes", "Morte • 0 fontes". Dado com zero não veio de papel nenhum. É comum a data de nascimento completa, com dia e mês, estar zerada enquanto o nome tem três fontes.
+1. **Leia o número ao lado de cada dado.** Na ficha, cada fato traz a sua contagem: "Nascimento • 2 fontes", "Morte • 0 fontes". Dado com zero não tem papel nenhum anexado ali. É comum a data de nascimento completa, com dia e mês, estar zerada enquanto o nome tem três fontes.
 2. **Abra a aba Fontes.** Ela lista cada documento, quem anexou e quando. É a única forma de saber **quais** são.
 3. **Compare com o que você já tem.** Documento que você já leu não é confirmação: é a mesma dedução, feita por outra pessoa. Documento diferente do seu, aí sim, vale abrir.
-4. **Veja o rodapé, "Últimas alterações".** Ramo inteiro mexido no mesmo dia, pela mesma conta, costuma ser montado de uma vez, por dedução, e não achado registro por registro.
-5. **Leia o aviso de ajuda à pesquisa.** O próprio FamilySearch aponta "nascimento depois da morte do pai", "buraco de três anos ou mais entre irmãos" e coisas assim. Aviso desses é sinal de que alguma data da ficha está errada, e você não sabe qual.
+4. **Veja o rodapé, "Últimas alterações".** Ramo inteiro mexido no mesmo dia, pela mesma conta, pode ter sido montado de uma vez, por dedução. Olhe as fontes com mais cuidado.
+5. **Leia o aviso de ajuda à pesquisa.** O próprio FamilySearch aponta coisas como filho nascido depois da morte do pai ou três anos ou mais sem filho entre dois irmãos. O primeiro caso pede conferir as datas. O segundo pode ser só um irmão que falta.
 
-**Exemplo.** A certidão de casamento prova que Bento Jatobá é filho de Rita Curió. Procurando a Rita, você acha uma ficha pronta: pais, avós e a cidade na Itália. Antes de copiar, abre a aba Fontes: há uma só, o mesmo casamento do Bento que você leu ontem. Tudo acima da Rita naquela ficha é dedução de outra pessoa. O passo continua **provável**.
+**Exemplo.** A certidão de casamento prova que Bento Jatobá é filho de Rita Curió. Procurando a Rita, você acha uma ficha pronta: pais, avós e a cidade na Itália. Antes de copiar, abre a aba Fontes: há uma só, o mesmo casamento do Bento que você leu ontem. O passo de Bento para Rita continua **provado**, pela certidão. Tudo acima da Rita é **pista**: uma lista de nomes para ir procurar.
 
-**Quando engana.** Fonte anexada não quer dizer fonte lida: muita gente anexa pelo índice, sem abrir a imagem. Fonte diferente da sua pode ser outro índice do mesmo documento — confira o número do filme antes de contar como segunda prova. E o contrário também vale: ficha sem fonte nenhuma pode estar certa, vinda da memória de um parente. Só não serve para subir a nota do seu passo.
+**Quando engana.** Fonte anexada não quer dizer fonte lida: muita gente anexa pelo índice, sem abrir a imagem. Fonte diferente da sua pode ser outro índice do mesmo documento: confira o número do filme antes de contar como segunda prova. E o contrário também vale: ficha sem fonte nenhuma pode estar certa, vinda da memória de um parente. Só não serve para subir a nota do seu passo.
+
+Testado em 28/12/2026, numa família de imigrantes: a única fonte da ficha era o mesmo óbito que já tinha sido lido. Dica de [araujogbs](https://github.com/araujogbs), no [PR 115](https://github.com/jotage0410/genealogia-brasil/pull/115).
 
 ## Homônimos: a linha do tempo
 Dois homens com o mesmo nome no mesmo lugar? Faça uma linha para cada registro com data, estado civil, profissão, cônjuge e moradia. Se um é "solteiro" num ano em que o outro já é "viúvo", são dois. Isso já derrubou um ramo inteiro que parecia pronto.
