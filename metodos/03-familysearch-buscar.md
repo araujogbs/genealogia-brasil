@@ -98,6 +98,8 @@ Exemplo inventado: procurar a tia-avó Hosana num estado devolve centenas de fol
 
 O que fazer: nunca busque esse nome sozinho. Junte com `+` um sobrenome da família, ou um segundo nome raro, e conte com uma lista ainda suja. Se der, prefira buscar pelos irmãos de nome comum e achar a pessoa pelo assento deles.
 
+**A mesma armadilha vale fora da igreja.** Muito prenome brasileiro é palavra do dicionário: **Divino, Aparecida, Natal, Rosa, Céu, Amparo, Luz, Boa**. Aqui o remédio é outro, e é simples: **busque o nome inteiro como uma frase só**, não o nome curto. `+"Divino Jatobá da Mata"`, nunca `+"Divino Jatobá"`. Se o nome inteiro der zero, aí sim volte ao curto — mas lendo os trechos, nunca a contagem. Cuidado redobrado em acervo de língua espanhola, onde palavras como "días", "luz" e "rosa" estão em toda folha de cartório e o buscador não separa os idiomas. Testado em 29/12/2026: um prenome que é palavra comum, somado a um sobrenome frequente, devolveu **1.124 resultados**, e na primeira página inteira **nenhum era gente** — em todos a palavra aparecia solta no meio de outra frase, metade delas em espanhol. O nome inteiro deu **zero**, e esse zero valia mais que os 1.124. *Engana:* a contagem alta faz parecer que o nome é comum; é o contrário, é a palavra que é comum.
+
 Testado em 28/12/2026, com um desses nomes: sozinho, 290 resultados num estado; somado a um sobrenome, 20, e vários ainda eram a palavra da reza. Dica de [feliperfranca](https://github.com/feliperfranca), no [PR 184](https://github.com/jotage0410/genealogia-brasil/pull/184).
 
 ### Lugar que também é palavra comum
@@ -107,6 +109,21 @@ Irmão do caso de cima, e mais traiçoeiro, porque o resultado parece legítimo.
 O que fazer: busque pelo **nome por extenso e antigo** da localidade, nunca pela palavra curta. Não `+"Coluna"`, e sim `+"Santo Antonio da Coluna"`. Se precisar mesmo da forma curta, case com outra expressão que só apareça em registro de gente — um sobrenome composto, nunca um termo médico.
 
 Exemplo inventado: `+"Barra"` num livro de óbitos traz "barra de ferro", "Barra Funda" e "barra do rio"; `+"Barra do Ipê"` traz a cidade.
+
+### O nome antigo do distrito: onde achá-lo, e o que mais ele entrega
+
+A regra de cima manda buscar pelo nome antigo. Falta dizer **como descobri-lo** e por que ele vale mais do que parece.
+
+Milhares de cidades brasileiras nasceram como distrito de outro município e foram emancipadas entre 1948 e 1963, ou em 1971. Enquanto era distrito, o nome era outro: quase sempre o santo padroeiro mais o nome do lugar. Os livros de cartório e os papéis de fórum escreveram **o nome antigo**, porque era o nome que existia.
+
+1. **Ache o nome.** A página da cidade no **IBGE Cidades**, em "Histórico", traz o ano da emancipação, o nome de distrito e o município-mãe. A Wikipédia costuma repetir os três.
+2. **Busque o nome antigo sozinho**, como frase única, sem sobrenome nenhum: `+"Santo Antonio do Passarinho"`. Esse é o **teste de cobertura**: se ele voltar documentos, o corpus existe, e só então um zero com sobrenome é um zero de verdade.
+3. **Olhe sob que cidade os documentos estão catalogados.** Vão estar no **município-mãe**, não na cidade de hoje. É lá que o catálogo e a busca de Imagens têm acervo; a cidade nova costuma dar zero nos dois, e o próprio site responde "procure no município que cerca este lugar".
+4. Só então acrescente o sobrenome: `+"Santo Antonio do Passarinho" +"Jatobá"`.
+
+**De quebra, essa lista mostra para onde a família foi.** Boa parte do que volta não é papel da região: são **óbitos de outros estados**, de gente registrada como "natural de" lá. Quando um ramo some de uma cidade, essa é a melhor pista de para onde ele saiu — e os óbitos recentes dos estados de destino costumam estar indexados por texto, ao contrário dos livros da cidade de origem.
+
+Testado em 29/12/2026, num município de Minas emancipado em 1971: o nome de hoje deu zero no catálogo e zero em Imagens; o nome antigo, entre aspas, no texto completo, devolveu **76 documentos** do município-mãe, de 1890 a 1921 — e entre eles óbitos em **três outros estados**, de 1958 a 2011, de naturais do distrito. *Engana:* o nome antigo tem grafias ("Santo Antonio", "Sto. Antonio", "S. Antonio"), dois lugares podem ter o mesmo santo, e o acervo do município-mãe costuma **parar nos anos 1920** — serve para a geração dos tataravós, não para a dos avós.
 
 Testado em 29/12/2026: a palavra curta somada a um sobrenome devolveu oito resultados, e **os oito** eram a coluna vertebral — "neoplasia coluna", "coluna cervical", "fratura de coluna". Com o nome por extenso, a mesma busca deu zero, que era a resposta verdadeira. Dica de [araujogbs](https://github.com/araujogbs), no [PR 200](https://github.com/jotage0410/genealogia-brasil/pull/200).
 
