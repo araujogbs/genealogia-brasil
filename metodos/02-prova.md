@@ -34,6 +34,7 @@ Conserte primeiro o que está perto: avós e bisavós. Um erro ali derruba tudo 
 12. **"Filha legítima" impresso no formulário** vale pouco. Escrito à mão pelo padre vale mais.
 13. **Resumo de buscador não é fonte.** Abra a página.
 14. **Resultado igual por cópia.** Duas árvores que beberam da mesma fonte são uma prova só.
+15. **Num casamento, a naturalidade dos pais é o campo mais fraco do assento.** Quem declara onde o pai e a mãe nasceram é o próprio noivo, de memória, muitas vezes sobre um pai já morto e uma terra que ele nunca viu. "Natural deste Estado" num casamento não prova que a família é dali: prova que o noivo achava que era. Anote como **pista**, por mais limpa que esteja a letra, e procure o **óbito do próprio pai** — ali quem declara costuma ser alguém que conviveu — ou, melhor, o **casamento dele**, onde ele mesmo declarou. Discordaram? O óbito da própria pessoa ganha do casamento do filho. Exemplo inventado: Bento Jatobá casa em 1946 e diz que o pai era "natural deste Estado"; o óbito do pai, de cinco meses antes, diz Alagoas. O ramo é alagoano, e quem parasse no casamento varreria o estado errado por anos. *Engana* nos dois sentidos: se o filho morava com o pai e era adulto, o campo melhora; e um óbito declarado por vizinho ou por funcionário do hospital pode ser tão ruim quanto. Olhe sempre **quem foi o declarante**, que o assento diz. Testado em 29/12/2026, uma vez, nos dois papéis lidos na imagem, com cinco meses entre eles: o óbito estava certo.
 
 ## A ficha já estava pronta: como medir o que ela vale
 

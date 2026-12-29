@@ -195,6 +195,8 @@ O zero pode ser da busca, e não do livro. Quando você tem motivo para achar qu
 5. **Passe para o texto completo**, com o nome entre aspas e a cidade: `+"Nome Completo" +Cidade`. Um óbito que deu zero na busca por nome com a cidade veio em primeiro lugar assim, em 27/12/2026.
 6. **Leia folha por folha** os anos que importam. Dois papéis fortes da nossa pesquisa só saíram assim.
 
+**Sobrenome com til ou acento: o zero não vale.** O texto completo procura no que a máquina leu da imagem, e em letra manuscrita o til e os acentos são o que ela mais erra. **Brandão** vira **Brando**, **Conceição** vira **Conceicao** ou **Conceiçao**. Antes de aceitar o zero, busque também a forma **sem acento e sem til**, a forma **truncada** do jeito que a máquina erraria, e um **nome próprio raro** da mesma pessoa no lugar do sobrenome. Exemplo inventado: o livro traz "Rita Curió Jatobá", a máquina leu "Rita Curio Jatoba", e a busca pela forma certa devolve zero — a busca por "Curio" acha. *Engana* porque a forma sem acento traz muito mais ruído, inclusive espanhol e português de Portugal: some o lugar ou o ano para apertar. Testado em 29/12/2026: um assento que eu já tinha **aberto e lido na imagem**, com o sobrenome escrito com til, não aparecia na busca por esse sobrenome.
+
 **No texto completo, dentro de um filme, teste também o contrário.** Ali já vimos o zero sumir quando se *põe* o ano:
 1. Busque o sobrenome com o número do filme, sem ano.
 2. Deu zero? Ponha um período que cubra o filme inteiro e refaça.
