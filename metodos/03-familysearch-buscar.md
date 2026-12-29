@@ -217,6 +217,20 @@ Exemplo inventado: "Jatobá" no filme dá zero. Com o período de 1866 a 1890, t
 
 **Quando engana:** sem o ano aparece gente de outra época, então confira a data na página. Por período, fica de fora o registro que o site não datou: para esse, só dentro do filme. Sobrenome comum só rende dentro de um filme. E zero que você teve com filtro de ano, no passado, precisa ser refeito.
 
+### O catálogo deu zero? A busca de Imagens é outra base
+O catálogo (`/search/catalog`, campo Lugar) e a busca de Imagens (`/records/images/search-results`, caixa Place) **não leem o mesmo acervo**. Cidade que o catálogo não conhece pode ter centenas de grupos de imagem, e livro que está no catálogo pode não ter imagem nenhuma on-line.
+
+1. Busque a cidade no catálogo, pelo campo Lugar.
+2. Deu zero? Antes de concluir qualquer coisa, busque a **mesma cidade** na busca de Imagens.
+3. Faça o contrário também: livro que apareceu no catálogo nem sempre aparece em Imagens.
+4. Nos dois, teste o estado inteiro antes de aceitar o zero. Se o estado responde, a busca está de pé e o zero é da cidade.
+
+**Exemplo inventado:** a cidade onde morava Bento Jatobá dá **zero** no catálogo, sem uma obra sequer, e **684 grupos de imagens** na busca de Imagens, quase todos processos de cartório judicial. Quem parou no catálogo perdeu o acervo inteiro.
+
+**Testei** em 29/12/2026, numa pesquisa real, nas duas cidades vizinhas que me interessavam, com o estado inteiro como teste de cobertura: o estado devolveu 49 obras no catálogo, o que mostra que a busca funcionava e o zero era mesmo da cidade.
+
+**Quando engana:** o contrário é mais traiçoeiro — livro listado no catálogo pode existir só em microfilme, para ver no centro de história familiar. E nenhum dos dois cobre o que a paróquia ou o cartório nunca deixou filmar. Dica de [araujogbs](https://github.com/araujogbs).
+
 ### O registro pode estar na ficha de um parente
 O índice às vezes grava o ano ou um nome errado, e aí nenhuma busca por nome, lugar e década acha o registro. Mas alguém pode ter anexado esse registro a uma ficha da árvore coletiva.
 

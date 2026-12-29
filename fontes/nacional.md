@@ -30,6 +30,22 @@ O site tem dois campos de busca, e eles não se comportam igual:
 
 **Quando engana:** a contagem no alto pode estar certa enquanto a ficha mostrada está errada, então não confie na contagem sozinha. E, como o site começa em 2000, zero não quer dizer que a pessoa esteja viva: pode ter morrido antes. Antes de concluir, teste o zero com um sobrenome comum na mesma cidade. Dica de [araujogbs](https://github.com/araujogbs), no [PR 97](https://github.com/jotage0410/genealogia-brasil/pull/97).
 
+### CNF Brasil: ele procura por começo de palavra, não por pedaço
+Esta é a armadilha que mais faz perder gente na base, e não aparece em lugar nenhum da tela.
+
+A busca casa o que você digitou com o **começo** de uma palavra do nome. Digitar `SILVA` acha SILVANETE, SILVANA e SILVANO — e **não acha** quem tem "da Silva" no fim do nome. Para achar um sobrenome composto, dê o nome **desde a primeira palavra**. Mínimo de três letras: com menos, abre um aviso.
+
+Mais duas coisas vistas no mesmo teste:
+- Na página de resultado, **o filtro de estado e cidade funciona**, mas só se o nome for redigitado ali.
+- O endereço de uma página de resultado **não pode ser aberto de novo nem buscado por link**: ele depende da sessão e volta para a página inicial. A paginação se faz clicando.
+- A verificação do Cloudflare na maioria das vezes passa sozinha. Quando aparece a caixinha "Verify you are human", quem marca é a pessoa.
+
+**Exemplo inventado:** você procura **Bento Jatobá**, falecido numa cidade pequena. Nome exato: zero. Então filtra a cidade e busca "MAR": a cidade inteira devolve 3 registros, todos depois de 2015. A conclusão certa não é que Bento esteja vivo — é que a base não cobre aquela cidade.
+
+**Testei** em 29/12/2026: busquei pela página inicial e pela de resultado, com nome exato e solto, com e sem filtro de cidade. O teste de cobertura com um começo de nome comum devolveu milhares no país e **três** na cidade pequena.
+
+**Quando engana:** a busca por começo de palavra faz a pessoa parecer inexistente quando só faltou dar o nome desde o início. E a cobertura desigual faz um zero de cidade pequena parecer prova de que não houve óbito. Dica de [araujogbs](https://github.com/araujogbs).
+
 ## Arquivos e bibliotecas
 
 | Fonte | Para quê | Situação |
